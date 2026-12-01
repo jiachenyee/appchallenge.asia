@@ -9,6 +9,9 @@
   <style>
     body { word-break: keep-all; overflow-wrap: break-word; }
     .register[aria-disabled="true"] { background: #3a3a3c; color: #8e8e93; cursor: default; }
+    .organiser-logos { display: flex; gap: 16px; align-items: center; }
+    .organiser-logos > * { flex: 0 1 240px; min-width: 0; }
+    .organiser-logos img { display: block; width: 100%; height: auto; }
   </style>
 </head>
 <body>
@@ -119,7 +122,10 @@
     <section aria-labelledby="organised-heading">
       <h2 id="organised-heading">주최</h2>
       <p>이 행사는 <b>Community for Swift Students</b>와 <b>Swift Students Cafe</b>가 주최합니다. Community for Swift Students는 한국의 Swift 학생들을 위한 커뮤니티입니다. Swift Students Cafe는 아시아 각지의 Swift Student Challenge 수상자와 학생 커뮤니티 리더들이 모인 커뮤니티입니다.</p>
-      <img src="../assets/ww.logo.sscafe.png" alt="Swift Students Cafe">
+      <div class="organiser-logos">
+        <a href="https://wwdc.kr"><img src="../assets/kr.logo.cfss.png" alt="Community for Swift Students"></a>
+        <img src="../assets/ww.logo.sscafe.png" alt="Swift Students Cafe">
+      </div>
     </section>
 
     <section aria-labelledby="questions-heading">
