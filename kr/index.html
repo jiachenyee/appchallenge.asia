@@ -1,11 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Asia Student App Challenge Korea: Build an app and take part in a student app challenge.">
-  <title>Asia Student App Challenge — Korea</title>
+  <meta name="description" content="Asia Student App Challenge Korea: 앱을 만들고 학생 앱 챌린지에 참여해 보세요.">
+  <title>Asia Student App Challenge — 한국</title>
   <link rel="stylesheet" href="../styles.css">
+  <style>
+    body { word-break: keep-all; overflow-wrap: break-word; }
+    .register[aria-disabled="true"] { background: #3a3a3c; color: #8e8e93; cursor: default; }
+    .organiser-logos { display: flex; gap: 16px; align-items: center; }
+    .organiser-logos > * { flex: 0 1 240px; min-width: 0; }
+    .organiser-logos img { display: block; width: 100%; height: auto; }
+  </style>
 </head>
 <body>
   <header class="hero">
@@ -13,39 +20,39 @@
       <!-- TODO: Fill in when icon  -->
       <!-- <img class="hero-accessory" id="hero-accessory" src="../assets/kr.....png" alt="" aria-hidden="true"> -->
       <img class="hero-globe" src="../assets/kr.globe.png" alt="" aria-hidden="true">
-      <img class="hero-logo" src="../assets/kr.logo.svg" alt="Asia Student App Challenge (Korea)">
+      <img class="hero-logo" src="../assets/kr.logo.svg" alt="Asia Student App Challenge (한국)">
 
     </div>
 
     <!-- TODO: Fill in registration link -->
-    <a class="register" href="https://example.com">Register</a>
-    <p class="dates">Nov 2026 – Jan 2027 • An initiative by <b>Swift Students Cafe</b>.</p>
+    <a class="register register-wide" aria-disabled="true">Coming soon</a>
+    <p class="dates">2026년 12월 – 2027년 1월<br><b>Community for Swift Students</b>와 <b>Swift Students Cafe</b>가 주관합니다.</p>
 
     <img src="../assets/ww.hero.rocket.png" width="100%" alt="" aria-hidden="true">
   </header>
 
   <main>
     <section aria-labelledby="what-heading">
-      <h2 id="what-heading">What?</h2>
-      <p>Build an app — individually with Xcode or Swift Playground — that can be experienced in 3 minutes, without the use of internet, that demonstrates excellence in <mark>innovation</mark>, <mark>creativity</mark>, <mark>social impact</mark>, or <mark>inclusivity</mark>. The project's zip file has to be under 25 MB.<br><br>All participants will receive feedback on how they can take their projects further; Winners will receive an exclusive pin, along with special gifts.<br><br>No prior experience is required.</p>
+      <h2 id="what-heading">무엇을 하나요?</h2>
+      <p>Xcode app 또는 App Playground로 개인 앱을 만들어 보세요. iOS, iPadOS, macOS, visionOS, tvOS, 또는 watchOS의 모든 Apple 플랫폼 형태로 가능합니다. 인터넷 연결 없이 3분 안에 체험할 수 있고, <mark>혁신성</mark>, <mark>창의성</mark>, <mark>사회적 영향력</mark>, <mark>포용성</mark> 중 하나 이상에서 뛰어난 앱이어야 합니다. 프로젝트 zip 파일은 500MB 미만이어야 합니다.<br><br>모든 참가자는 프로젝트를 더 발전시킬 수 있도록 피드백을 받게 되며, 수상자에게는 한정판 핀 배지와 특별한 선물을 드립니다.<br><br>사전 경험은 필요하지 않습니다.</p>
     </section>
 
     <section aria-labelledby="who-heading">
-        <h2 id="who-heading">Who?</h2>
+        <h2 id="who-heading">누가 참여하나요?</h2>
 
         <div class="who-content">
             <div class="who-text">
               <!-- TODO: Update if there are different requirements, for example, in Pohang, you might want to mention it's only for academy students/alumni -->
-              <p>This challenge is for students in Korea who fulfil one of the following requirements:</p>
+              <p>이 챌린지는 다음 조건 중 하나를 충족하는 한국의 학생을 대상으로 합니다.</p>
 
               <ul>
-                  <li>Be enrolled in an accredited academic institution</li>
-                  <li>Graduated in the last 6 months and are awaiting acceptance or have received acceptance to an accredited academic institution.</li>
+                  <li>인가된 교육기관에 재학 중인 학생</li>
+                  <li>최근 6개월 이내에 졸업했으며, 인가된 교육기관의 입학 결과를 기다리고 있거나 입학 허가를 받은 학생</li>
               </ul>
 
-              <p>No prior technical or design experience is required to participate.</p>
-              
-              <p>You will need either a Mac or iPad capable of running <a href="https://developer.apple.com/xcode">Xcode</a> or <a href="https://developer.apple.com/swift-playground">Swift Playground</a> to participate.</p>
+              <p>참가에 기술이나 디자인 경험은 필요하지 않습니다.</p>
+
+              <p>참가하려면 <a href="https://developer.apple.com/xcode">Xcode</a> 또는 <a href="https://developer.apple.com/swift-playground">Swift Playground</a>를 실행할 수 있는 Mac 또는 iPad가 필요합니다.</p>
             </div>
 
             <div class="who-art" aria-hidden="true">
@@ -55,81 +62,84 @@
     </section>
 
     <section aria-labelledby="when-heading">
-      <h2 id="when-heading">When?</h2>
+      <h2 id="when-heading">언제 하나요?</h2>
+      <p>구체적인 날짜는 12월 중 업데이트 됩니다.</p>
       <ol class="timeline">
         <!-- TODO: Update timeline -->
         <li>
           <!-- TODO: If you have an application process, mention it here. If not, remove this entire <li> block. -->
           <img src="../assets/ww.applications.png" alt="" aria-hidden="true">
-          <div><h3>Applications</h3><p>Until Nov 9<br>We're looking for participants who are interested in learning something new, trying something out, and building apps! No prior experience required. Selected participants will be notified by Nov 10.</p></div>
+          <div><h3>참가 신청</h3><p>12월 말까지<br>새로운 것을 배우고, 무언가에 도전하고, 앱을 만들어 보고 싶은 참가자를 찾고 있어요! 사전 경험은 필요하지 않습니다. 선정된 참가자에게는 킥오프 전까지 개별 안내드립니다.</p></div>
         </li>
         <li>
           <!-- TODO: Update date and location, as you see fit. -->
           <img src="../assets/ww.kickoff.png" alt="" aria-hidden="true">
-          <div><h3>Kick-Off</h3><p>DATE<br>Join us at LOCATION for a kick-off, including technical, design, and ideation sessions.<br>Required for all participants.</p></div>
+          <div><h3>킥오프</h3><p>1월 초<br>서울에서 기술, 디자인, 아이디에이션 세션으로 구성된 킥오프를 진행합니다.<br>모든 참가자는 필수로 참석해야 합니다.</p></div>
         </li>
         <li>
           <!-- TODO: If you have check-ins or sessions, add it here. If not, remove this entire <li> block. -->
           <img src="../assets/ww.checkins.png" alt="" aria-hidden="true">
-          <div><h3>Check-Ins</h3><p>Optional check-in sessions at LOCATION where you will be able to work on your projects, loan devices, and get feedback.</p></div>
+          <div><h3>체크인</h3><p>서울에서 선택 참여형 체크인 세션을 진행합니다. 프로젝트 작업을 하고, 기기를 대여하고, 피드백을 받을 수 있어요.</p></div>
         </li>
         <li>
           <img src="../assets/ww.submissions.png" alt="" aria-hidden="true">
-          <div><h3>Submission</h3><p>Jan 9 – Jan 13<br>Submit your creations online during the submission window.</p></div>
+          <div><h3>제출</h3><p>1월 9일 – 1월 13일<br>제출 기간 동안 온라인으로 작품을 제출해 주세요.</p></div>
         </li>
         <li>
           <img src="../assets/ww.celebration.png" alt="" aria-hidden="true">
-          <div><h3>Celebration</h3><p>Jan 23<br>All participants are invited to join us for a special half-day celebration at LOCATION.<br>Winners will be announced at this event.</p></div>
+          <div><h3>셀러브레이션</h3><p>1월 23일<br>서울에서 열리는 반나절 특별 셀러브레이션에 모든 참가자를 초대합니다.<br>수상자는 이 행사에서 발표됩니다.</p></div>
         </li>
       </ol>
     </section>
 
     <section aria-labelledby="cities-heading" hidden>
-      <h2 id="cities-heading">Not from Korea?</h2>
-      <p>Join the event from your city.</p>
+      <h2 id="cities-heading">한국에 살고 있지 않나요?</h2>
+      <p>여러분이 사는 도시에서 이벤트에 참여해 보세요.</p>
       <div class="cities-scroll">
         <article>
-          <div class="city-image"><img src="../assets/my.twintowers.png" alt="Illustration of the Petronas Twin Towers"></div>
-          <h3>Kuala Lumpur</h3>
-          <p>Malaysia</p>
+          <div class="city-image"><img src="../assets/my.twintowers.png" alt="페트로나스 트윈 타워 일러스트"></div>
+          <h3>쿠알라룸푸르</h3>
+          <p>말레이시아</p>
         </article>
         <article>
-          <div class="city-image"><img src="../assets/tw.taipei101.png" alt="Illustration of Taipei 101"></div>
-          <h3>Taipei</h3>
-          <p>Taiwan</p>
+          <div class="city-image"><img src="../assets/tw.taipei101.png" alt="타이베이 101 일러스트"></div>
+          <h3>타이베이</h3>
+          <p>대만</p>
         </article>
         <article>
-          <div class="city-image"><img src="../assets/jp.mtfuji.png" alt="Illustration of Mount Fuji"></div>
-          <h3>Tokyo</h3>
-          <p>Japan</p>
+          <div class="city-image"><img src="../assets/jp.mtfuji.png" alt="후지산 일러스트"></div>
+          <h3>도쿄</h3>
+          <p>일본</p>
         </article>
         <article>
-          <div class="city-image"><img src="../assets/ph.jeepney.png" alt="Illustration of a Philippine jeepney"></div>
-          <h3>Manila</h3>
-          <p>Philippines</p>
+          <div class="city-image"><img src="../assets/ph.jeepney.png" alt="필리핀 지프니 일러스트"></div>
+          <h3>마닐라</h3>
+          <p>필리핀</p>
         </article>
       </div>
     </section>
 
     <section aria-labelledby="organised-heading">
-      <h2 id="organised-heading">Organisers</h2>
-      <p>This event is organised by the <b>Swift Students Cafe</b> community, in collaboration with local Apple Developer communities. Swift Students Cafe is a community Swift Student Challenge winners and student community leaders from all over Asia.</p>
-      <img src="../assets/ww.logo.sscafe.png" alt="Swift Students Cafe">
+      <h2 id="organised-heading">주최</h2>
+      <p>이 행사는 <b>Community for Swift Students</b>와 <b>Swift Students Cafe</b>가 주최합니다. Community for Swift Students는 한국의 Swift 학생들을 위한 커뮤니티입니다. Swift Students Cafe는 아시아 각지의 Swift Student Challenge 수상자와 학생 커뮤니티 리더들이 모인 커뮤니티입니다.</p>
+      <div class="organiser-logos">
+        <a href="https://wwdc.kr"><img src="../assets/kr.logo.cfss.png" alt="Community for Swift Students"></a>
+        <img src="../assets/ww.logo.sscafe.png" alt="Swift Students Cafe">
+      </div>
     </section>
 
     <section aria-labelledby="questions-heading">
-      <!-- TODO: Update email -->
-      <h2 id="questions-heading">Questions?</h2>
-      <p>For any questions, contact us at <a href="mailto:example@example.com">example@example.com</a>.</p>
+      <h2 id="questions-heading">문의</h2>
+      <p>궁금한 점이 있다면 인스타그램 <a href="https://www.instagram.com/wwdc_scholars_kr/">@wwdc_scholars_kr</a>으로 DM 주세요.</p>
     </section>
   </main>
   <footer>
     <main>
         <small>
-          The images and assets used on this site were hand-drawn, with iPad and Apple Pencil.
+          이 사이트의 이미지와 에셋은 iPad와 Apple Pencil로 직접 그렸습니다.
           <br>
           <br>
-          iPhone, iPad, Mac, Swift, Xcode, Swift Playground, Swift Student Challenge, and the Apple Logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+          iPhone, iPad, Mac, Swift, Xcode, Swift Playground, Swift Student Challenge 및 Apple 로고는 미국 및 기타 국가와 지역에서 등록된 Apple Inc.의 상표입니다.
         </small>
     </main>
   </footer>
