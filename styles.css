@@ -377,3 +377,28 @@ html:lang(th) body {
 html:lang(th) h2 {
   line-height: 1.35;
 }
+
+/* Thai page: organiser logos side by side, vertically centred */
+html:lang(th) .organiser-logos {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+html:lang(th) .organiser-logos > img {
+  flex: 0 1 160px;
+  min-width: 0;
+  height: auto;
+}
+
+html:lang(th) .organiser-logos > a {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+html:lang(th) .organiser-logos > a img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
