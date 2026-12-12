@@ -364,3 +364,16 @@ footer {
   display: block;
   height: 28px;
 }
+
+/* Thai page: Thai webfont + taller lines so tone marks don't clip */
+html:lang(th) {
+  font-family: "Noto Sans Thai", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+}
+
+html:lang(th) body {
+  line-height: 1.6;
+}
+
+html:lang(th) h2 {
+  line-height: 1.35;
+}
