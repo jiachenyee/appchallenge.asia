@@ -13,6 +13,7 @@ Students build an app, individually with Xcode or Swift Playground, that can be 
 | [`/my/`](my/index.html) | Kuala Lumpur, Malaysia | English | Live |
 | [`/tw/`](tw/index.html) | Taipei, Taiwan | 繁體中文 | Draft (TODOs) |
 | [`/jp/`](jp/index.html) | Tokyo, Japan | 日本語 | Draft |
+| [`/kr/`](kr/index.html) | Seoul, South Korea | 한국어 | Draft |
 
 Singapore and Malaysia are linked from the root page; other cities are commented out until they launch.
 
