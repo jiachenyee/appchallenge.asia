@@ -13,6 +13,7 @@ index.html        Root landing page (all-Asia), links to city pages
 sg/index.html     Singapore  — live, the reference page (lang="en")
 my/index.html     Malaysia   — live (lang="en")
 tw/index.html     Taiwan     — Traditional Chinese (lang="zh-Hant-TW"), body.no-image-save
+th/index.html     Thailand   — Thai (lang="th"), Noto Sans Thai via styles.css
 jp/index.html     Japan      — Japanese (lang="ja")
 styles.css        Single shared stylesheet (dark theme, mobile-first, max width 560px)
 shared.js         randomizeHero(images): picks a random #hero-accessory image

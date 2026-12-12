@@ -14,8 +14,9 @@ Students build an app, individually with Xcode or Swift Playground, that can be 
 | [`/tw/`](tw/index.html) | Taipei, Taiwan | 繁體中文 | Draft (TODOs) |
 | [`/jp/`](jp/index.html) | Tokyo, Japan | 日本語 | Draft |
 | [`/kr/`](kr/index.html) | Seoul, South Korea | 한국어 | Draft |
+| [`/th/`](th/index.html) | Bangkok, Thailand | ไทย | Live (hero art TODO) |
 
-Singapore and Malaysia are linked from the root page; other cities are commented out until they launch.
+Singapore, Malaysia, Taiwan and Thailand are linked from the root page; other cities are commented out until they launch.
 
 ## Tech
 
