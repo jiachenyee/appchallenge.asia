@@ -15,6 +15,10 @@
     .callout p { margin: 0; }
     .callout ol { margin: 8px 0 0; padding-left: 1.4em; list-style: decimal; }
     .callout li { display: list-item; margin-bottom: 4px; }
+    .step-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #0a84ff; color: #fff; font-size: .7rem; font-weight: 600; line-height: 1.4; vertical-align: middle; }
+    .register[aria-disabled="true"] { background: #3a3a3c; color: #8e8e93; cursor: default; }
+    .timeline .register { margin: 10px 0 0; }
+    .step-badge.next { background: transparent; color: #64aaff; box-shadow: inset 0 0 0 1px #64aaff; }
   </style>
 </head>
 <body>
@@ -29,7 +33,7 @@
 
     <a class="register register-wide" href="https://luma.com/x6bcwwof">참가 등록하기</a>
     <p class="register-note">챌린지에 참가하려면 킥오프 행사에 반드시 참석해야 합니다.</p>
-    <p class="dates">참가 신청 기한: 2026년 12월 18일 ~ 2026년 12월 26일<br><b>Community for Swift Students</b> · <b>Swift Students Cafe</b></p>
+    <p class="dates">참가 신청 기한: 2026년 12월 18일 ~ 2026년 12월 26일<br><b>Community for Swift Students</b></p>
 
     <img src="../assets/ww.hero.rocket.png" width="100%" alt="" aria-hidden="true">
   </header>
@@ -55,7 +59,7 @@
 
               <p>참가에 기술이나 디자인 경험은 필요하지 않습니다.</p>
 
-              <p>참가하려면 <a href="https://developer.apple.com/xcode">Xcode</a> 또는 <a href="https://developer.apple.com/swift-playground">Swift Playground</a>를 실행할 수 있는 Mac 또는 iPad가 필요합니다.</p>
+              <p>참가하려면 <a href="https://developer.apple.com/xcode">Xcode</a> 또는 <a href="https://developer.apple.com/swift-playground">Swift Playground</a>를 실행할 수 있는 Mac이 반드시 필요합니다.</p>
             </div>
 
             <div class="who-art" aria-hidden="true">
@@ -66,30 +70,29 @@
 
     <section aria-labelledby="when-heading">
       <h2 id="when-heading">언제 하나요?</h2>
-      <p>구체적인 날짜는 12월 중 업데이트 됩니다.</p>
       <ol class="timeline">
         <!-- TODO: Update timeline -->
-        <li>
+        <li data-start="2026-12-18" data-end="2026-12-26">
           <!-- TODO: If you have an application process, mention it here. If not, remove this entire <li> block. -->
           <img src="../assets/ww.applications.png" alt="" aria-hidden="true">
-          <div><h3>참가 신청</h3><p>12월 18일 ~ 12월 26일<br>새로운 것을 배우고, 무언가에 도전하고, 앱을 만들어 보고 싶은 참가자를 찾고 있어요! 사전 경험은 필요하지 않습니다. 선정된 참가자에게는 킥오프 전까지 개별 안내드립니다.</p></div>
+          <div><h3>참가 신청</h3><p>12월 18일 ~ 12월 26일<br>새로운 것을 배우고, 무언가에 도전하고, 앱을 만들어 보고 싶은 참가자를 찾고 있어요! 사전 경험은 필요하지 않습니다. 간단한 아이디어 하나만 있으면 됩니다. 간단한 아이디어와 함께 킥오프 이벤트에 참가 신청을 하세요. 선정된 참가자에게는 킥오프 전까지 개별 안내드립니다.</p></div>
         </li>
-        <li>
+        <li data-start="2027-01-04" data-end="2027-01-04">
           <!-- TODO: Update date and location, as you see fit. -->
           <img src="../assets/ww.kickoff.png" alt="" aria-hidden="true">
           <div><h3>킥오프</h3><p>1월 4일<br>서울에서 기술, 디자인, 아이디에이션 세션으로 구성된 킥오프를 진행합니다.<br>모든 참가자는 필수로 참석해야 합니다.</p></div>
         </li>
-        <li>
+        <li data-start="2027-01-05" data-end="2027-01-13">
           <!-- TODO: If you have check-ins or sessions, add it here. If not, remove this entire <li> block. -->
           <img src="../assets/ww.checkins.png" alt="" aria-hidden="true">
           <div><h3>멘토링</h3><p>2027년 1월 5일 ~ 2027년 1월 13일<br>Swift Student Challenge 수상자들과의 멘토링을 통해 아이디어를 앱으로 만드는 동안 피드백을 받을 수 있어요.</p></div>
         </li>
-        <li>
+        <li data-start="2027-01-09" data-end="2027-01-13">
           <img src="../assets/ww.submissions.png" alt="" aria-hidden="true">
           <div>
-            <h3>제출</h3><p>1월 9일 – 1월 13일<br>제출 기간 동안 아래 안내에 따라 메일로 작품을 제출해 주세요.</p>
+            <h3>제출</h3><p>1월 9일 – 1월 13일<br>제출 기간 동안 아래 안내에 따라 구글폼으로 작품을 제출해 주세요.</p>
             <div class="callout">
-              <p>제출은 아래 양식을 한국어로 채워 <a href="mailto:wwdc.scholars.kr@gmail.com">wwdc.scholars.kr@gmail.com</a>로 메일로 보내주세요. 1월 4일 킥오프 이벤트에 참석하지 않은 경우 제출이 불가합니다.</p>
+              <p>제출은 구글폼에서 아래 항목을 한국어로 작성해 제출해 주세요. 제출 버튼은 1월 9일 0시(KST)부터 열립니다. 1월 4일 킥오프 이벤트에 참석하지 않은 경우 제출이 불가합니다.</p>
               <ol>
                 <li>제출자 정보 (이름, 연락처, 소속 - 킥오프 이벤트 참석 여부 확인이 가능하게 이름이 일치해야 합니다)</li>
                 <li>앱 스크린샷 또는 영상</li>
@@ -100,9 +103,10 @@
                 <li>(서드파티 활용) 앱을 제작할 때 외부 오픈소스 코드, 퍼블릭 도메인 이미지 또는 사운드 등을 사용했나요? 사용했다면 어떤 목적으로 어떻게 활용했나요?</li>
               </ol>
             </div>
+            <a class="register register-wide" id="submit-button" href="https://forms.gle/Ga9DbpmbtUALNw5d8">구글폼으로 제출하기</a>
           </div>
         </li>
-        <li>
+        <li data-start="2027-01-23" data-end="2027-01-23">
           <img src="../assets/ww.celebration.png" alt="" aria-hidden="true">
           <div><h3>셀러브레이션</h3><p>1월 23일<br>서울에서 열리는 반나절 특별 셀러브레이션에 모든 참가자를 초대합니다.<br>장원(카테고리별 우수자)은 이 행사에서 발표됩니다.</p></div>
         </li>
@@ -161,6 +165,38 @@
     </main>
   </footer>
   <script src="../shared.js"></script>
+  <script>
+    // Submission button is open from 2027-01-09 00:00 KST until 2027-01-13 23:59 KST.
+    (function () {
+      var button = document.getElementById("submit-button");
+      var now = Date.now();
+      var label = null;
+      if (now < Date.parse("2027-01-09T00:00:00+09:00")) label = "구글폼으로 제출하기 (1월 9일부터)";
+      else if (now >= Date.parse("2027-01-14T00:00:00+09:00")) label = "제출이 마감되었습니다";
+      if (label) {
+        button.removeAttribute("href");
+        button.setAttribute("aria-disabled", "true");
+        button.textContent = label;
+      }
+    })();
+  </script>
+  <script>
+    // Badge the timeline step happening today (KST). Between steps, badge the next one instead.
+    (function () {
+      var today = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+      var steps = Array.prototype.slice.call(document.querySelectorAll(".timeline li[data-start]"));
+      var current = steps.filter(function (li) { return li.dataset.start <= today && today <= li.dataset.end; });
+      var next = current.length ? [] : steps.filter(function (li) { return li.dataset.start > today; }).slice(0, 1);
+      function badge(li, text, cls) {
+        var span = document.createElement("span");
+        span.className = "step-badge" + (cls ? " " + cls : "");
+        span.textContent = text;
+        li.querySelector("h3").appendChild(span);
+      }
+      current.forEach(function (li) { badge(li, "진행 중"); });
+      next.forEach(function (li) { badge(li, "다음 단계", "next"); });
+    })();
+  </script>
   <!-- <script>randomizeHero(["my.twintowers.png"])</script> -->
 </body>
 </html>
